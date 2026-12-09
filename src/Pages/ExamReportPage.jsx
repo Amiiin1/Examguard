@@ -19,6 +19,7 @@ export default function ExamReportPage() {
         <Link to="/instructor" className="mt-4 inline-block text-brand-600 hover:underline">Back to dashboard</Link>
       </div>
     )
+   
   }
 
   const subs = submissions.filter((s) => s.examId === examId)
